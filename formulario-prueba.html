@@ -1,0 +1,10 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Formulario de prueba</title>
+<body style="font-family:sans-serif;max-width:420px;margin:30px auto">
+<h2>Formulario de prueba (no oficial)</h2>
+<p>Pegá la URL del Webhook de tu n8n:</p>
+<input id="u" style="width:100%" placeholder="https://.../webhook-test/elevarte-consulta">
+<form method="post" target="_blank" onsubmit="this.action=document.getElementById('u').value.trim(); return !!this.action">
+<p>Nombre<br><input name="nombre" style="width:100%" value="Diego (ficticio)"></p>
+<p>Email<br><input name="email" type="email" style="width:100%" value="diego@example.com"></p>
+<p>Consulta<br><textarea name="mensaje" style="width:100%" rows="4">¿Cómo se agenda una asesoría?</textarea></p>
+<button>Enviar</button></form></body></html>
